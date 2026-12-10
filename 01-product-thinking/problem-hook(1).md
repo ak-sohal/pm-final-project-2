@@ -15,7 +15,7 @@ The misery moment: a coordinator with a late truck and an angry customer on the 
 We must solve the loss of enterprise accounts to leaner, faster rivals by addressing the daily friction that forces frontline coordinators to abandon RouteLogic for spreadsheets, texts, and workarounds when speed matters most.
 
 ## Value proposition
-For For frontline coordinators at enterprise fleets, we will deliver a fast, streamlined core experience that makes everyday routing and updates take seconds instead of minutes, without removing the enterprise depth  because because leaner rivals are winning renewals and demos on speed right now, and every month of workarounds erodes data quality and loyalty in our largest accounts..
+For Frontline coordinators at enterprise fleets, we will deliver a fast, streamlined core experience that makes everyday routing and updates take seconds instead of minutes, without removing the enterprise depth  because leaner rivals are winning renewals and demos on speed right now, and every month of workarounds erodes data quality and loyalty in our largest accounts..
 
 ## Cold-read self-review
 Yes, the business risk is a high stakes threat. 
