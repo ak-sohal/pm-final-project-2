@@ -1,11 +1,10 @@
 # Strategic Discovery Map (Module 1)
 
-> **Module 1 · Lab 1.** Repo file `01-product-thinking/strategic-map.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 1 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It's the discovery groundwork behind your `problem-hook.md`.
-
 ## Responses
-- **A feature from the map you could not defend as a priority for a 12-week roadmap:** _(not filled in)_
-- **A feature that looks "correct" but has zero strategic weight:** _(not filled in)_
-- **V3 compared with your Step 1 baseline: what changed, and was it your PM knowledge that forced it to be useful?:** _(not filled in)_
-- **Key takeaway: how does this show the PM thinks while the AI executes?:** _(not filled in)_
+- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** Friends (under Motivation). 
+It doesn't provide any direct value or outcome and is not one of the core features to keep in the 12 week roadmap. 
+Streaks and Badges are more relevant and give most of the motivation without the infrastructure.
+- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** Feature: streaks and badges. It looks right because gamification is standard in habit apps. But it has no strategic weight without any user research or analysis on the user retention.
+- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** Version 3 is much more detailed and refined. It is more of the PM knowledge and asking the right question / prompt to get a better result. 
+It is a clear result of what you ask is what you get.
+- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** PM supplies the clear problem framing and evaluation criteria. That is judgment, and the output depended on it. PM owns what counts as good and true. AI is fast in generating options against those criteria.
